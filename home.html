@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa de Repouso Vila Serena - Cuidado Humanizado para Idosos</title>
+<meta name="description" content="Residencial para idosos com cuidado humanizado, enfermagem 24h, atividades terapêuticas e ambiente acolhedor. Entre em contato e conheça nossos serviços.">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#a78bfa',secondary:'#fbbf24'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body { font-family: 'Inter', sans-serif; }
+.hero-bg { background-image: url('https://readdy.ai/api/search-image?query=Serene%20elderly%20care%20home%20interior%20with%20soft%20pastel%20colors%2C%20elderly%20people%20enjoying%20peaceful%20moments%20in%20a%20bright%20sunny%20garden%20with%20blooming%20flowers%2C%20gentle%20natural%20lighting%2C%20comfortable%20seating%20areas%2C%20peaceful%20and%20calming%20atmosphere%2C%20professional%20photography%20with%20soft%20pastel%20tones%20throughout%20the%20scene&width=1920&height=1080&seq=hero002&orientation=landscape'); }
+</style>
+</head>
+<body class="bg-gray-50">
+<nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<span class="font-['Pacifico'] text-2xl text-primary">Vila Serena</span>
+</div>
+<div class="hidden md:flex space-x-8">
+<a href="#home" class="text-gray-700 hover:text-primary transition-colors">Início</a>
+<a href="#about" class="text-gray-700 hover:text-primary transition-colors">Quem Somos</a>
+<a href="#services" class="text-gray-700 hover:text-primary transition-colors">Serviços</a>
+<a href="#infrastructure" class="text-gray-700 hover:text-primary transition-colors">Infraestrutura</a>
+<a href="#plans" class="text-gray-700 hover:text-primary transition-colors">Planos</a>
+<a href="#team" class="text-gray-700 hover:text-primary transition-colors">Equipe</a>
+<a href="#testimonials" class="text-gray-700 hover:text-primary transition-colors">Depoimentos</a>
+<a href="#blog" class="text-gray-700 hover:text-primary transition-colors">Blog</a>
+<a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contato</a>
+</div>
+<button class="md:hidden" id="mobile-menu-btn">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-menu-line text-xl"></i>
+</div>
+</button>
+</div>
+</div>
+<div class="md:hidden hidden" id="mobile-menu">
+<div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
+<a href="#home" class="block px-3 py-2 text-gray-700">Início</a>
+<a href="#about" class="block px-3 py-2 text-gray-700">Quem Somos</a>
+<a href="#services" class="block px-3 py-2 text-gray-700">Serviços</a>
+<a href="#infrastructure" class="block px-3 py-2 text-gray-700">Infraestrutura</a>
+<a href="#plans" class="block px-3 py-2 text-gray-700">Planos</a>
+<a href="#team" class="block px-3 py-2 text-gray-700">Equipe</a>
+<a href="#testimonials" class="block px-3 py-2 text-gray-700">Depoimentos</a>
+<a href="#blog" class="block px-3 py-2 text-gray-700">Blog</a>
+<a href="#contact" class="block px-3 py-2 text-gray-700">Contato</a>
+</div>
+</div>
+</nav>
+<section id="home" class="hero-bg bg-cover bg-center bg-no-repeat min-h-screen flex items-center relative">
+<div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+<div class="w-full relative z-10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-2xl">
+<h1 class="text-5xl font-bold text-gray-900 mb-6 leading-tight">
+Cuidado Humanizado<br>
+<span class="text-primary">para Quem Você Ama</span>
+</h1>
+<p class="text-xl text-gray-700 mb-8 leading-relaxed">
+Na Vila Serena, oferecemos um lar acolhedor onde seus familiares recebem cuidado especializado 24 horas, com carinho, respeito e dignidade em cada momento.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 mb-12">
+<button class="bg-primary text-white px-8 py-4 !rounded-button font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap">
+Agende uma Visita
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 !rounded-button font-semibold hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+Conheça Nossos Planos
+</button>
+</div>
+<div class="grid grid-cols-3 gap-8">
+<div class="text-center">
+<div class="text-3xl font-bold text-primary mb-2">15+</div>
+<div class="text-gray-600">Anos de Experiência</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-primary mb-2">24h</div>
+<div class="text-gray-600">Enfermagem</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-primary mb-2">100%</div>
+<div class="text-gray-600">Famílias Satisfeitas</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Quem Somos</h2>
+<p class="text-lg text-gray-700 mb-6">
+Há mais de 15 anos, a Vila Serena dedica-se ao cuidado humanizado de idosos, oferecendo um ambiente seguro, acolhedor e repleto de carinho. Nossa missão é proporcionar qualidade de vida, dignidade e felicidade para cada residente.
+</p>
+<p class="text-gray-600 mb-8">
+Acreditamos que cada pessoa merece viver seus anos dourados com conforto, respeito e alegria. Por isso, nossa equipe multidisciplinar trabalha incansavelmente para criar um verdadeiro lar, onde cada detalhe é pensado no bem-estar dos nossos residentes.
+</p>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
+<i class="ri-check-line text-primary"></i>
+</div>
+<span class="text-gray-700">Equipe especializada e capacitada</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
+<i class="ri-check-line text-primary"></i>
+</div>
+<span class="text-gray-700">Infraestrutura moderna e segura</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
+<i class="ri-check-line text-primary"></i>
+</div>
+<span class="text-gray-700">Atividades personalizadas</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=Modern%20elderly%20care%20facility%20team%20of%20healthcare%20professionals%20smiling%20warmly%20in%20a%20bright%20comfortable%20living%20room%20with%20elderly%20residents%2C%20professional%20photography%2C%20natural%20lighting%2C%20welcoming%20atmosphere&width=600&height=400&seq=about001&orientation=landscape" alt="Equipe Vila Serena" class="rounded-xl shadow-lg object-cover w-full h-96">
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-xl text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-heart-pulse-line text-2xl text-primary"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Cuidado Médico Especializado</h3>
+<p class="text-gray-600">Equipe médica e de enfermagem 24 horas para garantir o bem-estar e segurança dos nossos residentes.</p>
+</div>
+<div class="bg-gradient-to-br from-yellow-50 to-yellow-100 p-8 rounded-xl text-center">
+<div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-home-heart-line text-2xl text-secondary"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Ambiente Familiar</h3>
+<p class="text-gray-600">Espaços aconchegantes e acolhedores que proporcionam conforto e sensação de lar para todos os residentes.</p>
+</div>
+<div class="bg-gradient-to-br from-pink-50 to-pink-100 p-8 rounded-xl text-center">
+<div class="w-16 h-16 bg-pink-500/10 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-group-line text-2xl text-pink-500"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Atividades Terapêuticas</h3>
+<p class="text-gray-600">Programas de atividades físicas, cognitivas e sociais para manter a qualidade de vida e bem-estar.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Nossos Serviços e Cuidados</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Oferecemos cuidado integral com serviços especializados para garantir o bem-estar, saúde e felicidade dos nossos residentes.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+<i class="ri-nurse-line text-2xl text-red-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Enfermagem 24h</h3>
+<p class="text-gray-600">Equipe de enfermagem qualificada disponível 24 horas por dia para cuidados médicos e administração de medicamentos.</p>
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+<i class="ri-restaurant-line text-2xl text-green-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Alimentação Balanceada</h3>
+<p class="text-gray-600">Cardápio elaborado por nutricionista com refeições saborosas e adequadas às necessidades de cada residente.</p>
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+<i class="ri-run-line text-2xl text-blue-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Atividades Físicas</h3>
+<p class="text-gray-600">Fisioterapia e exercícios adaptados para manter a mobilidade e fortalecer a musculatura dos residentes.</p>
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+<i class="ri-brain-line text-2xl text-purple-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Estímulo Cognitivo</h3>
+<p class="text-gray-600">Atividades lúdicas e terapêuticas para estimular a memória e manter as funções cognitivas ativas.</p>
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+<i class="ri-hotel-bed-line text-2xl text-yellow-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Quartos Confortáveis</h3>
+<p class="text-gray-600">Acomodações individuais e compartilhadas com móveis adaptados e ambiente acolhedor.</p>
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+<div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+<i class="ri-shield-check-line text-2xl text-indigo-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Segurança Total</h3>
+<p class="text-gray-600">Sistema de monitoramento 24h, equipamentos de segurança e protocolos rigorosos de proteção.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="infrastructure" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Nossa Infraestrutura</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Espaços planejados para proporcionar conforto, segurança e bem-estar em cada ambiente da Vila Serena.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="relative group overflow-hidden rounded-xl">
+<img src="https://readdy.ai/api/search-image?query=Beautiful%20therapeutic%20garden%20in%20elderly%20care%20facility%20with%20comfortable%20benches%2C%20colorful%20flowers%2C%20walking%20paths%2C%20peaceful%20atmosphere%2C%20natural%20lighting%2C%20professional%20photography&width=400&height=300&seq=infra001&orientation=landscape" alt="Jardins Terapêuticos" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-semibold">Jardins Terapêuticos</h3>
+<p class="text-sm opacity-90">Espaços verdes para relaxamento</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl">
+<img src="https://readdy.ai/api/search-image?query=Comfortable%20living%20room%20in%20elderly%20care%20home%20with%20soft%20furniture%2C%20warm%20lighting%2C%20television%20area%2C%20social%20space%20for%20residents%2C%20cozy%20atmosphere%2C%20modern%20interior%20design&width=400&height=300&seq=infra002&orientation=landscape" alt="Salas de Convivência" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-semibold">Salas de Convivência</h3>
+<p class="text-sm opacity-90">Ambientes para socialização</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl">
+<img src="https://readdy.ai/api/search-image?query=Modern%20comfortable%20bedroom%20in%20elderly%20care%20facility%20with%20hospital%20bed%2C%20personal%20furniture%2C%20natural%20light%2C%20private%20bathroom%2C%20warm%20and%20homely%20atmosphere%2C%20accessible%20design&width=400&height=300&seq=infra003&orientation=landscape" alt="Quartos Privativos" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-semibold">Quartos Privativos</h3>
+<p class="text-sm opacity-90">Acomodações confortáveis</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl">
+<img src="https://readdy.ai/api/search-image?query=Modern%20medical%20clinic%20room%20in%20elderly%20care%20facility%20with%20medical%20equipment%2C%20examination%20table%2C%20clean%20white%20environment%2C%20professional%20healthcare%20setting&width=400&height=300&seq=infra004&orientation=landscape" alt="Clínica Médica" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-semibold">Clínica Médica</h3>
+<p class="text-sm opacity-90">Atendimento médico no local</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl">
+<img src="https://readdy.ai/api/search-image?query=Dining%20room%20in%20elderly%20care%20facility%20with%20round%20tables%2C%20comfortable%20chairs%2C%20natural%20lighting%2C%20welcoming%20atmosphere%20for%20meals%2C%20clean%20and%20modern%20design&width=400&height=300&seq=infra005&orientation=landscape" alt="Refeitório" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-semibold">Refeitório</h3>
+<p class="text-sm opacity-90">Espaço para refeições</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl">
+<img src="https://readdy.ai/api/search-image?query=Physical%20therapy%20room%20in%20elderly%20care%20facility%20with%20exercise%20equipment%2C%20mats%2C%20rehabilitation%20tools%2C%20bright%20and%20clean%20environment%2C%20professional%20healthcare%20setting&width=400&height=300&seq=infra006&orientation=landscape" alt="Sala de Fisioterapia" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-lg font-semibold">Sala de Fisioterapia</h3>
+<p class="text-sm opacity-90">Reabilitação e exercícios</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="plans" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Planos e Modalidades</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Escolha o plano que melhor atende às necessidades do seu familiar. Todos incluem cuidado humanizado e atenção especializada.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-white border-2 border-gray-200 rounded-xl p-6 hover:border-primary transition-colors">
+<div class="text-center mb-6">
+<div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-sun-line text-2xl text-blue-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Diarista</h3>
+<p class="text-gray-600 text-sm">Cuidado durante o dia</p>
+</div>
+<ul class="space-y-3 mb-6">
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Cuidado das 8h às 18h</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Alimentação incluída</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Atividades terapêuticas</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Acompanhamento médico</span>
+</li>
+</ul>
+<button class="w-full bg-gray-100 text-gray-700 py-3 !rounded-button font-semibold hover:bg-gray-200 transition-colors whitespace-nowrap">
+Solicitar Orçamento
+</button>
+</div>
+<div class="bg-white border-2 border-primary rounded-xl p-6 relative">
+<div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+<span class="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold">Mais Popular</span>
+</div>
+<div class="text-center mb-6">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-home-heart-line text-2xl text-primary"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Residencial Mensal</h3>
+<p class="text-gray-600 text-sm">Cuidado integral 24h</p>
+</div>
+<ul class="space-y-3 mb-6">
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Cuidado 24 horas</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Quarto privativo</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Todas as refeições</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Atividades completas</span>
+</li>
+</ul>
+<button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap">
+Solicitar Orçamento
+</button>
+</div>
+<div class="bg-white border-2 border-gray-200 rounded-xl p-6 hover:border-primary transition-colors">
+<div class="text-center mb-6">
+<div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-heart-pulse-line text-2xl text-red-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Cuidados Especiais</h3>
+<p class="text-gray-600 text-sm">Para necessidades específicas</p>
+</div>
+<ul class="space-y-3 mb-6">
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Enfermagem especializada</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Fisioterapia intensiva</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Dieta personalizada</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Acompanhamento médico</span>
+</li>
+</ul>
+<button class="w-full bg-gray-100 text-gray-700 py-3 !rounded-button font-semibold hover:bg-gray-200 transition-colors whitespace-nowrap">
+Solicitar Orçamento
+</button>
+</div>
+<div class="bg-white border-2 border-gray-200 rounded-xl p-6 hover:border-primary transition-colors">
+<div class="text-center mb-6">
+<div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-hospital-line text-2xl text-purple-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Internação Assistida</h3>
+<p class="text-gray-600 text-sm">Recuperação pós-hospitalar</p>
+</div>
+<ul class="space-y-3 mb-6">
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Cuidado pós-cirúrgico</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Reabilitação intensiva</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Monitoramento 24h</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="ri-check-line text-green-500"></i>
+<span class="text-sm text-gray-600">Equipe especializada</span>
+</li>
+</ul>
+<button class="w-full bg-gray-100 text-gray-700 py-3 !rounded-button font-semibold hover:bg-gray-200 transition-colors whitespace-nowrap">
+Solicitar Orçamento
+</button>
+</div>
+</div>
+</div>
+</section>
+<section id="team" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Nossa Equipe</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Profissionais qualificados e dedicados ao cuidado humanizado, trabalhando com amor e competência para o bem-estar dos nossos residentes.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-white rounded-xl p-6 text-center shadow-sm">
+<img src="https://readdy.ai/api/search-image?query=Professional%20female%20doctor%20in%20white%20coat%20smiling%20warmly%2C%20middle-aged%2C%20confident%20and%20caring%20expression%2C%20medical%20professional%20portrait%2C%20high%20quality%20photography&width=300&height=300&seq=team001&orientation=squarish" alt="Dra. Maria Santos" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h3 class="text-lg font-semibold text-gray-900 mb-1">Dra. Maria Santos</h3>
+<p class="text-primary text-sm mb-2">Diretora Médica</p>
+<p class="text-gray-600 text-sm">Geriatra com 20 anos de experiência em cuidados com idosos.</p>
+</div>
+<div class="bg-white rounded-xl p-6 text-center shadow-sm">
+<img src="https://readdy.ai/api/search-image?query=Professional%20male%20nurse%20in%20medical%20uniform%20smiling%20kindly%2C%20experienced%20healthcare%20worker%2C%20compassionate%20expression%2C%20medical%20professional%20portrait%2C%20high%20quality%20photography&width=300&height=300&seq=team002&orientation=squarish" alt="Enf. João Silva" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h3 class="text-lg font-semibold text-gray-900 mb-1">Enf. João Silva</h3>
+<p class="text-primary text-sm mb-2">Coordenador de Enfermagem</p>
+<p class="text-gray-600 text-sm">Especialista em geriatria com foco em cuidados paliativos.</p>
+</div>
+<div class="bg-white rounded-xl p-6 text-center shadow-sm">
+<img src="https://readdy.ai/api/search-image?query=Professional%20female%20physiotherapist%20in%20uniform%20smiling%20warmly%2C%20healthcare%20professional%2C%20caring%20and%20professional%20expression%2C%20medical%20portrait%2C%20high%20quality%20photography&width=300&height=300&seq=team003&orientation=squarish" alt="Ft. Ana Costa" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h3 class="text-lg font-semibold text-gray-900 mb-1">Ft. Ana Costa</h3>
+<p class="text-primary text-sm mb-2">Fisioterapeuta</p>
+<p class="text-gray-600 text-sm">Especializada em reabilitação geriátrica e mobilidade.</p>
+</div>
+<div class="bg-white rounded-xl p-6 text-center shadow-sm">
+<img src="https://readdy.ai/api/search-image?query=Professional%20female%20nutritionist%20in%20healthcare%20uniform%20smiling%20kindly%2C%20experienced%20healthcare%20worker%2C%20warm%20and%20caring%20expression%2C%20medical%20professional%20portrait%2C%20high%20quality%20photography&width=300&height=300&seq=team004&orientation=squarish" alt="Nut. Carla Lima" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h3 class="text-lg font-semibold text-gray-900 mb-1">Nut. Carla Lima</h3>
+<p class="text-primary text-sm mb-2">Nutricionista</p>
+<p class="text-gray-600 text-sm">Especialista em nutrição geriátrica e dietas terapêuticas.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="testimonials" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Depoimentos</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Veja o que as famílias e residentes falam sobre o cuidado e carinho que recebem na Vila Serena.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-gray-50 rounded-xl p-6">
+<div class="flex items-center mb-4">
+<img src="https://readdy.ai/api/search-image?query=Elderly%20woman%20smiling%20happily%20and%20peacefully%2C%20warm%20and%20content%20expression%2C%20natural%20lighting%2C%20portrait%20photography%2C%20high%20quality%2C%20grandmother%20figure&width=60&height=60&seq=test001&orientation=squarish" alt="Dona Rosa" class="w-12 h-12 rounded-full mr-3 object-cover">
+<div>
+<h4 class="font-semibold text-gray-900">Dona Rosa Oliveira</h4>
+<p class="text-sm text-gray-600">Residente há 2 anos</p>
+</div>
+</div>
+<p class="text-gray-700 italic">"Aqui me sinto em casa. A equipe é maravilhosa e sempre me trata com muito carinho. As atividades são divertidas e fiz muitos amigos novos."</p>
+</div>
+<div class="bg-gray-50 rounded-xl p-6">
+<div class="flex items-center mb-4">
+<img src="https://readdy.ai/api/search-image?query=Middle-aged%20woman%20smiling%20gratefully%2C%20family%20member%20expression%2C%20warm%20and%20thankful%20look%2C%20natural%20lighting%2C%20portrait%20photography%2C%20high%20quality&width=60&height=60&seq=test002&orientation=squarish" alt="Patricia Santos" class="w-12 h-12 rounded-full mr-3 object-cover">
+<div>
+<h4 class="font-semibold text-gray-900">Patricia Santos</h4>
+<p class="text-sm text-gray-600">Filha de residente</p>
+</div>
+</div>
+<p class="text-gray-700 italic">"Minha mãe está muito feliz na Vila Serena. A equipe é atenciosa e profissional. Tenho total tranquilidade sabendo que ela está bem cuidada."</p>
+</div>
+<div class="bg-gray-50 rounded-xl p-6">
+<div class="flex items-center mb-4">
+<img src="https://readdy.ai/api/search-image?query=Elderly%20man%20smiling%20contentedly%2C%20peaceful%20and%20happy%20expression%2C%20natural%20lighting%2C%20portrait%20photography%2C%20high%20quality%2C%20grandfather%20figure&width=60&height=60&seq=test003&orientation=squarish" alt="Sr. José" class="w-12 h-12 rounded-full mr-3 object-cover">
+<div>
+<h4 class="font-semibold text-gray-900">Sr. José Ferreira</h4>
+<p class="text-sm text-gray-600">Residente há 1 ano</p>
+</div>
+</div>
+<p class="text-gray-700 italic">"A comida é deliciosa e o jardim é lindo. Gosto muito das atividades de fisioterapia. Me sinto valorizado e respeitado aqui."</p>
+</div>
+</div>
+</div>
+</section>
+<section id="blog" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Blog e Artigos</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Conteúdos informativos sobre saúde, cuidados e bem-estar para idosos e suas famílias.
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Elderly%20people%20doing%20gentle%20exercise%20and%20physical%20therapy%20in%20a%20bright%20room%2C%20healthy%20aging%2C%20wellness%20activities%2C%20professional%20healthcare%20setting%2C%20natural%20lighting&width=400&height=250&seq=blog001&orientation=landscape" alt="Exercícios para Idosos" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="text-sm text-primary mb-2">15 de Novembro, 2024</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">5 Exercícios Essenciais para Idosos</h3>
+<p class="text-gray-600 mb-4">Descubra atividades físicas seguras e benéficas que ajudam a manter a mobilidade e fortalecer a musculatura na terceira idade.</p>
+<button class="text-primary font-semibold hover:text-blue-700 transition-colors">Ler mais →</button>
+</div>
+</article>
+<article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Healthy%20nutritious%20meal%20for%20elderly%20people%2C%20colorful%20vegetables%20and%20balanced%20diet%2C%20professional%20food%20photography%2C%20appetizing%20and%20healthy%20food%20presentation&width=400&height=250&seq=blog002&orientation=landscape" alt="Alimentação Saudável" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="text-sm text-primary mb-2">12 de Novembro, 2024</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Alimentação Saudável na Terceira Idade</h3>
+<p class="text-gray-600 mb-4">Entenda a importância de uma dieta balanceada e como ela contribui para a qualidade de vida e bem-estar dos idosos.</p>
+<button class="text-primary font-semibold hover:text-blue-700 transition-colors">Ler mais →</button>
+</div>
+</article>
+<article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Elderly%20people%20engaging%20in%20cognitive%20activities%20and%20memory%20games%2C%20mental%20stimulation%2C%20social%20interaction%2C%20bright%20and%20cheerful%20environment%2C%20healthcare%20setting&width=400&height=250&seq=blog003&orientation=landscape" alt="Estímulo Cognitivo" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="text-sm text-primary mb-2">10 de Novembro, 2024</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Atividades para Estimular a Memória</h3>
+<p class="text-gray-600 mb-4">Conheça jogos e exercícios mentais que ajudam a manter as funções cognitivas ativas e saudáveis.</p>
+<button class="text-primary font-semibold hover:text-blue-700 transition-colors">Ler mais →</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="contact" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Entre em Contato</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Estamos prontos para esclarecer suas dúvidas e agendar uma visita. Entre em contato conosco e conheça a Vila Serena.
+</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Nome Completo</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Seu nome">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Telefone</label>
+<input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="(11) 99999-9999">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">E-mail</label>
+<input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="seu@email.com">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Interesse</label>
+<div class="relative">
+<button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg text-left bg-white focus:ring-2 focus:ring-primary focus:border-transparent pr-8" id="interest-select">
+Selecione seu interesse
+<div class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+<i class="ri-arrow-down-s-line"></i>
+</div>
+</button>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Mensagem</label>
+<textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Conte-nos como podemos ajudar..."></textarea>
+</div>
+<button type="submit" class="w-full bg-primary text-white py-4 !rounded-button font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap">
+Enviar Mensagem
+</button>
+</form>
+</div>
+<div class="space-y-8">
+<div>
+<h3 class="text-2xl font-semibold text-gray-900 mb-6">Informações de Contato</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+<i class="ri-phone-line text-xl text-primary"></i>
+</div>
+<div>
+<p class="font-semibold text-gray-900">Telefone</p>
+<p class="text-gray-600">(11) 3456-7890</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center">
+<i class="ri-whatsapp-line text-xl text-secondary"></i>
+</div>
+<div>
+<p class="font-semibold text-gray-900">WhatsApp</p>
+<p class="text-gray-600">(11) 99876-5432</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center">
+<i class="ri-mail-line text-xl text-orange-500"></i>
+</div>
+<div>
+<p class="font-semibold text-gray-900">E-mail</p>
+<p class="text-gray-600">contato@vilaserena.com.br</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center">
+<i class="ri-map-pin-line text-xl text-purple-500"></i>
+</div>
+<div>
+<p class="font-semibold text-gray-900">Endereço</p>
+<p class="text-gray-600">Rua das Flores, 123<br>Jardim Sereno - São Paulo/SP</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-100 rounded-xl p-6">
+<h4 class="font-semibold text-gray-900 mb-3">Horário de Funcionamento</h4>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between">
+<span class="text-gray-600">Segunda a Sexta:</span>
+<span class="text-gray-900">8h às 18h</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Sábado:</span>
+<span class="text-gray-900">9h às 16h</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Domingo:</span>
+<span class="text-gray-900">10h às 15h</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<div class="bg-gray-200 rounded-xl h-96 flex items-center justify-center" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png'); background-size: cover; background-position: center;">
+<div class="bg-white/90 backdrop-blur-sm rounded-lg p-4">
+<p class="text-gray-700 font-medium">Vila Serena - Residencial para Idosos</p>
+<p class="text-gray-600 text-sm">Rua das Flores, 123 - Jardim Sereno</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<span class="font-['Pacifico'] text-2xl text-white">Vila Serena</span>
+<p class="text-gray-400 mt-4">Cuidado humanizado e acolhedor para idosos, proporcionando qualidade de vida e bem-estar em um ambiente familiar.</p>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-4">Links Rápidos</h4>
+<ul class="space-y-2">
+<li><a href="#about" class="text-gray-400 hover:text-white transition-colors">Quem Somos</a></li>
+<li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Serviços</a></li>
+<li><a href="#plans" class="text-gray-400 hover:text-white transition-colors">Planos</a></li>
+<li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contato</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-4">Serviços</h4>
+<ul class="space-y-2">
+<li><span class="text-gray-400">Enfermagem 24h</span></li>
+<li><span class="text-gray-400">Fisioterapia</span></li>
+<li><span class="text-gray-400">Atividades Terapêuticas</span></li>
+<li><span class="text-gray-400">Alimentação Balanceada</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-4">Contato</h4>
+<div class="space-y-2">
+<p class="text-gray-400">(11) 3456-7890</p>
+<p class="text-gray-400">contato@vilaserena.com.br</p>
+<p class="text-gray-400">Rua das Flores, 123<br>São Paulo/SP</p>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-8 pt-8 text-center">
+<p class="text-gray-400">&copy; 2024 Vila Serena. Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+<div class="fixed bottom-6 right-6 z-50">
+<button class="bg-secondary text-white w-14 h-14 rounded-full shadow-lg hover:bg-green-700 transition-colors flex items-center justify-center">
+<i class="ri-whatsapp-fill text-2xl"></i>
+</button>
+</div>
+<script id="mobile-menu-script">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+mobileMenuBtn.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+});
+</script>
+<script id="smooth-scroll-script">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+const offsetTop = targetElement.offsetTop - 80;
+window.scrollTo({
+top: offsetTop,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script id="form-interaction-script">
+document.addEventListener('DOMContentLoaded', function() {
+const form = document.querySelector('form');
+const interestSelect = document.getElementById('interest-select');
+if (form) {
+form.addEventListener('submit', function(e) {
+e.preventDefault();
+alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+});
+}
+if (interestSelect) {
+interestSelect.addEventListener('click', function() {
+const options = ['Visita ao local', 'Informações sobre planos', 'Cuidados especiais', 'Internação assistida'];
+const selectedOption = options[Math.floor(Math.random() * options.length)];
+this.textContent = selectedOption;
+});
+}
+});
+</script>
+</body>
+</html>
